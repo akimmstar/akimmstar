@@ -40,7 +40,7 @@
 
 **🌐 [Porto](https://github.com/akimmstar/Porto)**
 **🌐 [ProgCashier](https://github.com/akimmstar/ProgCashier)**
-
+**🌐 [FinKaFlow](https://akimmstar.github.io/fin-ka-flow/)**
 **🌐 [Tamantulipp](https://github.com/akimmstar/Tamantulipp)**
 
 ---
