@@ -1,10 +1,11 @@
+
 <div align="center">
 
 # 👾 Hi, I'm Luqman!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1100&color=8B5CF6&center=true&vCenter=true&width=550&lines=Junior+Data+Engineer;Learning+Python%2C+SQL+%26+Web+Development;Welcome+to+my+Developer+Arcade!" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1100&color=A78BFA&center=true&vCenter=true&width=600&lines=Junior+Data+Engineer;Learning+Python%2C+SQL+%26+Web+Development;Welcome+to+my+Developer+Arcade!" alt="Animated introduction" />
 
-**Curious about data, databases, and building useful web projects.**
+**Curious about data, databases, and building useful applications.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-akimmstar-181717?style=for-the-badge&logo=github)](https://github.com/akimmstar)
 [![Play Arcade](https://img.shields.io/badge/PLAY-MY_ARCADE-7C3AED?style=for-the-badge&logo=gamejolt&logoColor=white)](https://akimmstar.github.io/akimmstar/)
@@ -15,33 +16,47 @@
 
 ### 👨‍💻 About Me
 
-- 🎯 **Career interest:** Data Sience
-- 🌱 **Currently learning:** Python, SQL, web technologies, and database fundamentals
-- 📍 **Based in:** Padang, Indonesia
-- 💻 **What I enjoy:** Building projects, exploring data, and learning by experimenting
+- 🎓 Information Systems Student at UIN Imam Bonjol Padang
+- 🎯 Career Interest: Data Engineering & Analytics
+- 🌱 Currently Learning: Python, SQL, Web Development, and Databases
+- 📍 Based in: Padang, Indonesia
+- 💻 Interested in building applications and exploring data.
 
-### 🛠️ Tech Stack & Tools I'm Exploring
+### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode&theme=dark" alt="Tools and technologies I use or am learning" />
+
+<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode&theme=dark" alt="Technology stack" />
+
 </div>
 
-> Some tools are still part of my learning journey this section does not imply expert proficiency.
+> These technologies represent tools I use or am currently learning.
 
-### 💼 Experience & Learning Journey
+---
 
-| Focus | What I'm Working On |
-| --- | --- |
-| 📊 Data & SQL | Data preparation, basic analysis, and database queries |
-| 🌐 Web development | Small web projects and responsive interfaces |
-| 🗃️ Databases | Modeling and querying structured data |
+### 💼 Experience & Certifications
 
-### 🚀 Featured Project
+**IT Support Internship — 4 Months**
 
-**🌐 [Porto](https://github.com/akimmstar/Porto)**
-**🌐 [ProgCashier](https://github.com/akimmstar/ProgCashier)**
-**🌐 [FinKaFlow](https://akimmstar.github.io/fin-ka-flow/)**
-**🌐 [Tamantulipp](https://github.com/akimmstar/Tamantulipp)**
+- Computer assembly and laptop installation.
+- Assisted with Starlink equipment installation.
+- Assisted technicians with router network troubleshooting.
+
+**BNSP Certifications**
+
+- Junior Technical Support
+- Junior Technical Support Pusat Data
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| [🌐 Porto](https://github.com/akimmstar/Porto) | Personal portfolio and certificate showcase |
+| [💻 ProgCashier](https://github.com/akimmstar/ProgCashier) | Cashier application project |
+| [💰 FinKaFlow](https://akimmstar.github.io/fin-ka-flow/) | Personal finance tracking application |
+| [🌷 Tamantulipp](https://github.com/akimmstar/Tamantulipp) | Flower-themed web project |
 
 ---
 
@@ -49,39 +64,63 @@
 
 <div align="center">
 
-**⚡ Coding Statistics & Most Used Languages**
+**⚡ GitHub Overview**
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=akimmstar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=38BDF8&ring_color=8B5CF6" alt="GitHub statistics of akimmstar" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akimmstar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used programming languages across public repositories" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/overview.dark.svg" />
+  <img src="assets/profile/overview.light.svg" width="100%" alt="GitHub overview statistics" />
+</picture>
 
-**🔥 Contribution Streak**
+**📈 Contribution Momentum**
 
-<img width="70%" src="https://streak-stats.demolab.com?user=akimmstar&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=38BDF8&currStreakLabel=A78BFA" alt="Contribution streak for akimmstar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/momentum.dark.svg" />
+  <img src="assets/profile/momentum.light.svg" width="100%" alt="GitHub contribution momentum" />
+</picture>
 
-**📈 Contribution Activity (Last 31 Days)**
+**🔥 Contribution Streak & Calendar**
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akimmstar&bg_color=0D1117&color=C9D1D9&title_color=A78BFA&line=8B5CF6&point=38BDF8&area=true&area_color=8B5CF6&hide_border=true&days=31" alt="GitHub contribution activity graph for akimmstar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contributions.dark.svg" />
+  <img src="assets/profile/contributions.light.svg" width="100%" alt="GitHub contribution streak and calendar" />
+</picture>
+
+**💻 Most Used Programming Languages**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/languages.dark.svg" />
+  <img src="assets/profile/languages.light.svg" width="100%" alt="Programming language statistics" />
+</picture>
+
+**📦 Repository Statistics**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/repositories.dark.svg" />
+  <img src="assets/profile/repositories.light.svg" width="100%" alt="Repository statistics" />
+</picture>
 
 </div>
+
+> Statistics are automatically generated using GitHub Actions. Language distribution represents code detected in eligible public repositories, not skill proficiency.
 
 ---
 
 ### 🎮 My Contribution Arcade
 
-**👻 Pac-Man eats my contribution graph**
+**👻 Pac-Man Contribution Animation**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/pacman-contribution-graph.svg" />
-  <img alt="Animated Pac-Man contribution graph" src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/pacman-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution animation" />
 </picture>
 
-**🧱 Breakout destroys the contributions**
+**🧱 Breakout Contribution Animation**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/breakout-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/breakout-contribution-graph.svg" />
-  <img alt="Animated Breakout contribution graph" src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/breakout-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/breakout-contribution-graph.svg" width="100%" alt="Breakout contribution animation" />
 </picture>
 
 <details>
@@ -90,22 +129,21 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/github-contribution-grid-snake.svg" width="100%" alt="Snake contribution animation" />
 </picture>
 
 </details>
-
 
 ---
 
 <div align="center">
 
-### 🕹️ Want to play instead of just watching?
+### 🕹️ Want to Play Instead of Just Watching?
 
-**[PLAY SNAKE & MEMORY MATCH 🎮](https://akimmstar.github.io/akimmstar/)**
+[![Play Arcade](https://img.shields.io/badge/PLAY_SNAKE_%26_MEMORY-7C3AED?style=for-the-badge&logo=gamejolt&logoColor=white)](https://akimmstar.github.io/akimmstar/)
 
-*Two interactive games with keyboard and mobile support. Hosted by GitHub Pages.*
+*Explore my interactive Developer Arcade!*
 
-✨ **Always learning. Always building.** ✨
+✨ **Always Learning. Always Building.** ✨
 
 </div>
