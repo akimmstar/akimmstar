@@ -53,7 +53,6 @@
 
 | Project | Description |
 |---|---|
-| [🌐 Porto](https://github.com/akimmstar/Porto) | Personal portfolio and certificate showcase |
 | [💻 ProgCashier](https://github.com/akimmstar/ProgCashier) | Cashier application project |
 | [💰 FinKaFlow](https://akimmstar.github.io/fin-ka-flow/) | Personal finance tracking application |
 | [🌷 Tamantulipp](https://github.com/akimmstar/Tamantulipp) | Flower-themed web project |
