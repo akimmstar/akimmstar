@@ -1,0 +1,30 @@
+
+name: Update GitHub Profile Cards
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Profile Cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: akimmstar
+          cards: overview,momentum,contributions,languages,repositories
+          output-dir: assets/profile
+          themes: light,dark
+          palette: purple
+          language-limit: 8
+          commit: true
