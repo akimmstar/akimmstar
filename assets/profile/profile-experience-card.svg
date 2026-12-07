@@ -36,20 +36,19 @@
 
   <text x="39" y="160" fill="#A78BFA" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.35">EDUCATION</text>
   <text x="39" y="181" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">Information Systems Student</text>
-  <text x="39" y="199" fill="#AAB4C2" font-family="Arial, Helvetica, sans-serif" font-size="12">UIN Imam Bonjol Padang</text>
+  
+  <path d="M39 198H394" stroke="#252E3B" stroke-width="1"/>
+  <text x="39" y="221" fill="#A78BFA" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.35">CAREER FOCUS</text>
+  <text x="39" y="243" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">Data Engineering &amp; Analytics</text>
 
-  <path d="M39 214H394" stroke="#252E3B" stroke-width="1"/>
-  <text x="39" y="237" fill="#A78BFA" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.35">CAREER FOCUS</text>
-  <text x="39" y="259" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">Data Engineering &amp; Analytics</text>
+  <path d="M39 259H394" stroke="#252E3B" stroke-width="1"/>
+  <text x="39" y="282" fill="#A78BFA" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.35">CURRENTLY LEARNING</text>
+  <text x="39" y="304" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="13">Python · SQL · Web Development</text>
+  <text x="39" y="323" fill="#AAB4C2" font-family="Arial, Helvetica, sans-serif" font-size="12">Database fundamentals</text>
 
-  <path d="M39 275H394" stroke="#252E3B" stroke-width="1"/>
-  <text x="39" y="298" fill="#A78BFA" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.35">CURRENTLY LEARNING</text>
-  <text x="39" y="320" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="13">Python · SQL · Web Development</text>
-  <text x="39" y="339" fill="#AAB4C2" font-family="Arial, Helvetica, sans-serif" font-size="12">Database fundamentals</text>
-
-  <path d="M39 355H394" stroke="#252E3B" stroke-width="1"/>
-  <text x="39" y="378" fill="#A78BFA" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.35">LOCATION</text>
-  <text x="39" y="400" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="13">Padang, Indonesia</text>
+  <path d="M39 339H394" stroke="#252E3B" stroke-width="1"/>
+  <text x="39" y="362" fill="#A78BFA" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.35">LOCATION</text>
+  <text x="39" y="384" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="13">Indonesia</text>
 
   <rect x="35" y="420" width="363" height="43" rx="9" fill="#A78BFA" fill-opacity="0.07" stroke="#A78BFA" stroke-opacity="0.2"/>
   <text x="48" y="438" fill="#C4B5FD" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1">WHAT I ENJOY</text>
@@ -62,35 +61,35 @@
   <rect x="454" y="95" width="12" height="11" rx="1.5" fill="none" stroke="#7DD3FC" stroke-width="1.4"/>
   <path d="M457 95v-2h6v2M454 99h12" fill="none" stroke="#7DD3FC" stroke-width="1.3"/>
   <text x="481" y="99" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="0.45">EXPERIENCE &amp; CERTIFICATIONS</text>
-  <text x="481" y="117" fill="#8B95A5" font-family="Arial, Helvetica, sans-serif" font-size="10">PRACTICAL IT SUPPORT EXPERIENCE</text>
+  <text x="481" y="117" fill="#8B95A5" font-family="Arial, Helvetica, sans-serif" font-size="10">IT SUPPORT EXPERIENCE · DATA SKILLS</text>
   <path d="M450 137H809" stroke="#303846" stroke-width="1"/>
 
   <text x="452" y="160" fill="#38BDF8" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.25">IT SUPPORT INTERNSHIP</text>
-  <rect x="452" y="170" width="88" height="20" rx="10" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.35"/>
-  <text x="496" y="184" text-anchor="middle" fill="#7DD3FC" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">4 MONTHS</text>
+  <circle cx="458" cy="193" r="3" fill="#38BDF8"/>
+  <text x="470" y="197" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12">Computer assembly and laptop installation.</text>
 
-  <circle cx="458" cy="211" r="3" fill="#38BDF8"/>
-  <text x="470" y="215" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12">Computer assembly and laptop installation.</text>
+  <circle cx="458" cy="225" r="3" fill="#38BDF8"/>
+  <text x="470" y="229" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12">Assisted with Starlink equipment installation.</text>
 
-  <circle cx="458" cy="243" r="3" fill="#38BDF8"/>
-  <text x="470" y="247" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12">Assisted with Starlink equipment installation.</text>
+  <circle cx="458" cy="257" r="3" fill="#38BDF8"/>
+  <text x="470" y="261" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12">Assisted with router network troubleshooting.</text>
 
-  <circle cx="458" cy="275" r="3" fill="#38BDF8"/>
-  <text x="470" y="279" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12">Assisted technicians with router network</text>
-  <text x="470" y="295" fill="#AAB4C2" font-family="Arial, Helvetica, sans-serif" font-size="12">troubleshooting.</text>
+  <path d="M452 284H809" stroke="#303846" stroke-width="1"/>
+  <text x="452" y="306" fill="#38BDF8" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.15">DATA SKILL DEVELOPMENT · CURRENT LEARNING</text>
+  <text x="452" y="328" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12">Data preparation &amp; basic data analysis</text>
 
-  <path d="M452 317H809" stroke="#303846" stroke-width="1"/>
-  <text x="452" y="342" fill="#38BDF8" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.25">BNSP CERTIFICATIONS</text>
+  <path d="M452 345H809" stroke="#303846" stroke-width="1"/>
+  <text x="452" y="367" fill="#38BDF8" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.25">BNSP CERTIFICATIONS</text>
 
-  <rect x="452" y="354" width="355" height="43" rx="9" fill="#38BDF8" fill-opacity="0.055" stroke="#38BDF8" stroke-opacity="0.22"/>
-  <circle cx="471" cy="375" r="9" fill="#38BDF8" fill-opacity="0.16"/>
-  <path d="M467 375l3 3 5-6" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="489" y="379" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Junior Technical Support</text>
+  <rect x="452" y="379" width="355" height="36" rx="9" fill="#38BDF8" fill-opacity="0.055" stroke="#38BDF8" stroke-opacity="0.22"/>
+  <circle cx="471" cy="397" r="9" fill="#38BDF8" fill-opacity="0.16"/>
+  <path d="M467 397l3 3 5-6" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="489" y="401" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Junior Technical Support</text>
 
-  <rect x="452" y="406" width="355" height="43" rx="9" fill="#38BDF8" fill-opacity="0.055" stroke="#38BDF8" stroke-opacity="0.22"/>
-  <circle cx="471" cy="427" r="9" fill="#38BDF8" fill-opacity="0.16"/>
-  <path d="M467 427l3 3 5-6" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="489" y="431" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Junior Technical Support Pusat Data</text>
+  <rect x="452" y="422" width="355" height="36" rx="9" fill="#38BDF8" fill-opacity="0.055" stroke="#38BDF8" stroke-opacity="0.22"/>
+  <circle cx="471" cy="440" r="9" fill="#38BDF8" fill-opacity="0.16"/>
+  <path d="M467 440l3 3 5-6" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="489" y="444" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Junior Technical Support Pusat Data</text>
 
   <text x="808" y="466" text-anchor="end" fill="#758195" font-family="monospace" font-size="8" letter-spacing="1">AKIMMSTAR  /  PROFILE CARD</text>
 </svg>
