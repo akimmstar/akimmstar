@@ -79,12 +79,12 @@ function drawSnake() {
   }
   if (snake.food) {
     const x = snake.food.x * CELL, y = snake.food.y * CELL;
-    ctx.shadowColor = '#ff65b9'; ctx.shadowBlur = 17;
-    ctx.fillStyle = '#ff65b9'; ctx.beginPath(); ctx.arc(x + CELL / 2, y + CELL / 2, CELL * .32, 0, Math.PI * 2); ctx.fill();
+    ctx.shadowColor = '#38BDF8'; ctx.shadowBlur = 17;
+    ctx.fillStyle = '#38BDF8'; ctx.beginPath(); ctx.arc(x + CELL / 2, y + CELL / 2, CELL * .32, 0, Math.PI * 2); ctx.fill();
     ctx.shadowBlur = 0;
   }
   snake.body.forEach((part, index) => {
-    ctx.fillStyle = index ? '#33cfa5' : '#89f9d6';
+    ctx.fillStyle = index ? '#8B5CF6' : '#D9CCFF';
     ctx.fillRect(part.x * CELL + 2, part.y * CELL + 2, CELL - 4, CELL - 4);
     if (!index) { ctx.fillStyle = '#08261d'; ctx.fillRect(part.x * CELL + 12, part.y * CELL + 6, 3, 3); }
   });
