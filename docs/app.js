@@ -139,7 +139,7 @@ document.querySelectorAll('[data-dir]').forEach(button => button.addEventListene
 initSnake();
 
 // MEMORY MATCH — shuffled cards, guarded asynchronous flip resolution.
-const icons = ['🐍','👾','💎','🚀','⭐','🧠','🎯','⚡'];
+const icons = ['HTML','CSS','PY','SQL','JS','GIT','API','DB'];
 let memory = { deck: [], first: null, second: null, locked: false, moves: 0, pairs: 0, timer: null };
 function updateMemoryScores() {
   $('memory-moves').textContent = String(memory.moves).padStart(2, '0');
