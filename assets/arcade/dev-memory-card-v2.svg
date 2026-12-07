@@ -23,7 +23,7 @@
       values="32 47;32 43;32 47;32 50;32 47"
       dur="3.40s" begin="0.00s" repeatCount="indefinite"/>
     <g transform="translate(22 34)">
-      <animateTransform attributeName="transform" type="scale" values="1 1;0.05 1;1 1" keyTimes="0;.44;.52;1" dur="5.2s" begin="0.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values="1 1;0.05 1;0.05 1;1 1" keyTimes="0;.44;.52;1" dur="5.2s" begin="0.0s" repeatCount="indefinite"/>
       <g>
         <rect x="-22" y="-34" width="44" height="68" rx="7" fill="#1C2340" stroke="#7D73BD" stroke-width="1.2"/>
         <path d="M-12 -18h24M-12 -10h24M-12 -2h24M-12 6h24M-12 14h24" stroke="#A78BFA" stroke-opacity=".5" stroke-width="1.2"/>
