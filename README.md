@@ -31,15 +31,11 @@
 
 </div>
 
-<sub>Profile details and practical experience in one self-hosted card. The SVG is stored in this repository, so it does not rely on an external card-rendering service.</sub>
-
 ---
 
 ### Tech Stack &amp; Tools
 
 <div align="center">
-
-<p><strong>Floating skill items · Click an icon to open its official website</strong></p>
 
 <table align="center" cellpadding="10" cellspacing="6">
   <tr>
@@ -119,7 +115,7 @@
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
 
