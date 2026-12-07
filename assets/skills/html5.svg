@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="128" viewBox="0 0 112 128" role="img" aria-labelledby="title">
+  <title id="title">HTML5 floating skill item</title>
+  <rect x="7" y="5" width="98" height="112" rx="18" fill="#0D1117" stroke="#E34F26" stroke-width="1.4" stroke-opacity="0.48"/>
+  <rect x="10" y="8" width="92" height="106" rx="15" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+  <circle cx="56" cy="54" r="25" fill="#E34F26" opacity="0.07">
+    <animate attributeName="r" values="23;30;23" dur="3.8s" begin="0.48s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.035;0.13;0.035" dur="3.8s" begin="0.48s" repeatCount="indefinite"/>
+  </circle>
+  <ellipse cx="56" cy="94" rx="18" ry="3.6" fill="#E34F26" opacity="0.25">
+    <animate attributeName="rx" values="18;12;18" dur="3.50s" begin="0.48s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.24;0.08;0.24" dur="3.50s" begin="0.48s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 2;0 -6;0 2" dur="3.50s" begin="0.48s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="-8 56 54;8 56 54;-8 56 54" dur="6.80s" begin="0.48s" repeatCount="indefinite"/>
+    <g transform="translate(39.2 37.2) scale(1.4)">
+      <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" fill="none" stroke="#E34F26" stroke-width="1.7" stroke-linejoin="round" opacity="0.28" />
+      <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" fill="#E34F26" />
+    </g>
+  </g>
+  <g fill="#E34F26">
+    <rect x="22" y="29" width="3" height="3" opacity="0.8">
+      <animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.2s" begin="0.48s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="84" y="42" width="3" height="3" opacity="0.65">
+      <animate attributeName="opacity" values="0.1;0.85;0.1" dur="2.8s" begin="0.98s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="27" y="73" width="2.5" height="2.5" opacity="0.65">
+      <animate attributeName="opacity" values="0.1;0.8;0.1" dur="2.5s" begin="1.38s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="56" y="105" text-anchor="middle" fill="#E6EDF3" font-family="Arial, sans-serif" font-size="9.4" font-weight="600" letter-spacing="0.15">HTML5</text>
+</svg>
