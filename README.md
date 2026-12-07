@@ -175,7 +175,7 @@
       <sub>Classic reflex game · Keyboard and touch controls</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://akimmstar.github.io/akimmstar/" title="Open Dev Memory Match in Developer Arcade">
+      <a href="https://akimmstar.github.io/akimmstar/?game=memory" title="Open Dev Memory Match in Developer Arcade">
         <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/dev-memory-card.svg" width="100%" alt="Dev Memory Match — match programming and technology cards" />
       </a>
       <sub>Tech-stack brain game · HTML, CSS, Python, SQL, JS, Git, API, DB</sub>
