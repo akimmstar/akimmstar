@@ -14,7 +14,7 @@
 
 ---
 
-### 🧭 Profile & Experience
+### Profile & Experience
 
 <div align="center">
 
@@ -26,7 +26,7 @@
 
 ---
 
-### 🛠️ Tech Stack &amp; Tools
+### Tech Stack &amp; Tools
 
 <div align="center">
 
@@ -85,7 +85,7 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 <div align="center">
 
