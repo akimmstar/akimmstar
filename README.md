@@ -16,46 +16,13 @@
 
 ### 🧭 Profile & Experience
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👨‍💻 About Me</h3>
-      <p>
-        🎓 Information Systems Student<br/>
-        <strong>UIN Imam Bonjol Padang</strong>
-      </p>
-      <p>
-        🎯 <strong>Career Interest</strong><br/>
-        Data Engineering &amp; Analytics
-      </p>
-      <p>
-        🌱 <strong>Currently Learning</strong><br/>
-        Python, SQL, Web Development &amp; Databases
-      </p>
-      <p>
-        📍 <strong>Location</strong><br/>
-        Padang, Indonesia
-      </p>
-      <p>
-        💻 I enjoy building useful applications and exploring data.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💼 Experience &amp; Certifications</h3>
-      <p><strong>IT Support Internship · 4 Months</strong></p>
-      <ul>
-        <li>Computer assembly and laptop installation.</li>
-        <li>Assisted with Starlink equipment installation.</li>
-        <li>Assisted technicians with router network troubleshooting.</li>
-      </ul>
-      <p><strong>🏅 BNSP Certifications</strong></p>
-      <ul>
-        <li>Junior Technical Support</li>
-        <li>Junior Technical Support Pusat Data</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/profile/profile-experience-card.svg" width="100%" alt="Profile and experience card showing education, career focus, learning interests, IT support internship, and BNSP certifications" />
+
+</div>
+
+<sub>Profile details and practical experience in one self-hosted card. The SVG is stored in this repository, so it does not rely on an external card-rendering service.</sub>
 
 ---
 
