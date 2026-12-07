@@ -84,7 +84,7 @@
   </tr>
 </table>
 
-<p><sub>These icons represent tools I use or am currently learning. The floating and glow effects are self-contained SVG animations hosted in this repository.</sub></p>
+<p><sub>These icons represent tools I use or am currently learning.</sub></p>
 
 </div>
 
@@ -111,7 +111,7 @@
 
 </div>
 
-<sub>Each project card uses a self-hosted SVG identity. Select a card or its link to open the project.</sub>
+<p><sub>Select a card or its link to open the project.</sub><p>
 
 ---
 
@@ -186,18 +186,8 @@
 
 <br/>
 
-<a href="https://akimmstar.github.io/akimmstar/" title="Enter the Developer Arcade">
-  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/enter-arcade-button.svg" width="100%" alt="Enter the Arcade — play Neon Snake and Dev Memory Match" />
-</a>
-
 </div>
 
 <sub>Only two games are featured. The animated previews run automatically; the playable versions open in a responsive browser page with no installation required.</sub>
 
 ---
-
-<div align="center">
-
-✨ **Always Learning. Always Building.** ✨
-
-</div>
