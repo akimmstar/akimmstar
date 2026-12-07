@@ -1,14 +1,24 @@
-
 <div align="center">
 
-# 👾 Hi, I'm Luqman!
+<img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/profile/hero-card.svg" width="100%" alt="Animated neon introduction for Luqmanul Hakim" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1100&color=A78BFA&center=true&vCenter=true&width=600&lines=Junior+Data+Engineer;Learning+Python%2C+SQL+%26+Web+Development;Welcome+to+my+Developer+Arcade!" alt="Animated introduction" />
+<table align="center" width="100%" cellpadding="6" cellspacing="5">
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/akimmstar" title="Visit GitHub profile">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/social/github.svg" width="100%" alt="GitHub — @akimmstar, view profile" />
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/social/linkedin.svg" width="100%" alt="LinkedIn — profile coming soon" />
+    </td>
+    <td width="33%" align="center">
+      <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/social/instagram.svg" width="100%" alt="Instagram — profile coming soon" />
+    </td>
+  </tr>
+</table>
 
-**Curious about data, databases, and building useful applications.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-akimmstar-181717?style=for-the-badge&logo=github)](https://github.com/akimmstar)
-[![Play Arcade](https://img.shields.io/badge/PLAY-MY_ARCADE-7C3AED?style=for-the-badge&logo=gamejolt&logoColor=white)](https://akimmstar.github.io/akimmstar/)
+<sub>GitHub is available now. LinkedIn and Instagram links will be added when the profiles are ready.</sub>
 
 </div>
 
