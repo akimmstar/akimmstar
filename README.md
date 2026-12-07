@@ -18,7 +18,6 @@
   </tr>
 </table>
 
-<sub>GitHub is available now. LinkedIn and Instagram links will be added when the profiles are ready.</sub>
 
 </div>
 
@@ -105,19 +104,11 @@
       <a href="https://akimmstar.github.io/fin-ka-flow/" title="Open FinKaFlow live application">
         <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/projects/finkaflow.svg" width="100%" alt="FinKaFlow — personal finance tracker"/>
       </a>
-      <p align="center">
-        <a href="https://akimmstar.github.io/fin-ka-flow/"><strong>Live App ↗</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/akimmstar/fin-ka-flow">Source Code</a>
-      </p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/akimmstar/Tamantulipp" title="View Taman Tulip project repository">
         <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/projects/tamantulipp.svg" width="100%" alt="Taman Tulip — interactive flower garden"/>
       </a>
-      <p align="center">
-        <a href="https://github.com/akimmstar/Tamantulipp"><strong>View Repository ↗</strong></a>
-      </p>
     </td>
   </tr>
 </table>
