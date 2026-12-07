@@ -109,9 +109,10 @@
   </tr>
 </table>
 
+<p><sub>Select a card or its link to open the project.</sub><p>
+  
 </div>
 
-<p><sub>Select a card or its link to open the project.</sub><p>
 
 ---
 
@@ -146,15 +147,11 @@
 
 </div>
 
-> Statistics are automatically generated using GitHub Actions. Language distribution represents code detected in eligible public repositories, not skill proficiency.
-
 ---
 
-### 🎮 Developer Arcade
+### Developer Arcade
 
 <div align="center">
-
-<p>Two mini games. One neon playground. Both previews animate automatically — no clicking needed.</p>
 
 **01 · NEON SNAKE**
 
