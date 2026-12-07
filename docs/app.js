@@ -35,7 +35,6 @@ for (const key of Object.keys(tabs)) {
   });
 }
 const requestedGame = new URLSearchParams(window.location.search).get('game');
-showTab(requestedGame === 'memory' ? 'memory' : 'snake');
 
 // SNAKE — fixed-step movement, keyboard / touch controls.
 const canvas = $('snake-canvas');
@@ -43,6 +42,11 @@ const ctx = canvas.getContext('2d');
 const GRID = 18, CELL = canvas.width / GRID;
 const DIRS = { up: { x: 0, y: -1 }, down: { x: 0, y: 1 }, left: { x: -1, y: 0 }, right: { x: 1, y: 0 } };
 const snake = { body: [], direction: DIRS.right, next: DIRS.right, food: null, score: 0, best: 0, running: false, paused: false, timer: null, turned: false };
+
+// Select the requested game only after Snake state exists; the Memory deep link must not
+// access the Snake binding while it is still in the JavaScript temporal dead zone.
+showTab(requestedGame === 'memory' ? 'memory' : 'snake');
+
 try { snake.best = Number(localStorage.getItem('akimmstar.snakeBest')) || 0; } catch (_) { /* storage may be disabled */ }
 function foodPosition() {
   const empty = [];
