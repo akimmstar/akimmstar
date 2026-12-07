@@ -174,7 +174,4 @@
 <br/>
 
 </div>
-
-<sub>Only two games are featured. The animated previews run automatically; the playable versions open in a responsive browser page with no installation required.</sub>
-
 ---
