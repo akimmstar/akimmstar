@@ -87,10 +87,34 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| [💰 FinKaFlow](https://akimmstar.github.io/fin-ka-flow/) | Personal finance tracking application |
-| [🌷 Tamantulipp](https://github.com/akimmstar/Tamantulipp) | Flower-themed web project |
+<div align="center">
+
+<table align="center" width="100%" cellpadding="8" cellspacing="0">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://akimmstar.github.io/fin-ka-flow/" title="Open FinKaFlow live application">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/projects/finkaflow.svg" width="100%" alt="FinKaFlow — personal finance tracker"/>
+      </a>
+      <p align="center">
+        <a href="https://akimmstar.github.io/fin-ka-flow/"><strong>Live App ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/akimmstar/fin-ka-flow">Source Code</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/akimmstar/Tamantulipp" title="View Taman Tulip project repository">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/projects/tamantulipp.svg" width="100%" alt="Taman Tulip — interactive flower garden"/>
+      </a>
+      <p align="center">
+        <a href="https://github.com/akimmstar/Tamantulipp"><strong>View Repository ↗</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<sub>Each project card uses a self-hosted SVG identity. Select a card or its link to open the project.</sub>
 
 ---
 
