@@ -1,38 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-labelledby="title desc">
-<title id="title">Neon Snake — Arcade Game 01</title>
-<desc id="desc">A neon pixel snake moving through a dark purple grid, representing the classic Snake arcade game.</desc>
+<title id="title">Neon Snake — Animated Arcade Game 01</title>
+<desc id="desc">A glowing cyan and violet pixel snake gently floats and pulses over a neon grid, with animated border lighting and a pulsing food pixel.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#15102B"/></linearGradient>
- <linearGradient id="border" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
- <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#111827"/><stop offset=".58" stop-color="#101525"/><stop offset="1" stop-color="#17102D"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#A78BFA"/><stop offset=".52" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset=".5" stop-color="#38BDF8" stop-opacity=".5"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="4.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="boardClip"><rect x="18" y="18" width="188" height="184" rx="11"/></clipPath>
 </defs>
-<rect x="1" y="1" width="418" height="218" rx="17" fill="url(#bg)" stroke="#4A4168" stroke-width="1.4"/>
-<rect x="18" y="18" width="188" height="184" rx="11" fill="#0B1020" stroke="#303A57"/>
-<g stroke="#25304A" stroke-width=".7" opacity=".8">
- <path d="M31 29V191"/><path d="M51 29V191"/><path d="M71 29V191"/><path d="M91 29V191"/><path d="M111 29V191"/><path d="M131 29V191"/><path d="M151 29V191"/><path d="M171 29V191"/><path d="M191 29V191"/>
- <path d="M29 39H195"/><path d="M29 58H195"/><path d="M29 77H195"/><path d="M29 96H195"/><path d="M29 115H195"/><path d="M29 134H195"/><path d="M29 153H195"/><path d="M29 172H195"/><path d="M29 191H195"/>
-</g>
-<g fill="#38BDF8" filter="url(#glow)">
- <rect x="49" y="67" width="16" height="16" rx="4"/>
- <rect x="67" y="67" width="16" height="16" rx="4"/>
- <rect x="85" y="67" width="16" height="16" rx="4"/>
- <rect x="103" y="67" width="16" height="16" rx="4"/>
- <rect x="103" y="85" width="16" height="16" rx="4"/>
- <rect x="103" y="103" width="16" height="16" rx="4"/>
- <rect x="121" y="103" width="16" height="16" rx="4"/>
- <rect x="139" y="103" width="16" height="16" rx="4"/>
-</g>
-<rect x="156" y="103" width="16" height="16" rx="4" fill="#A78BFA" filter="url(#glow)">
- <animate attributeName="opacity" values="1;.4;1" dur="1.6s" repeatCount="indefinite"/>
+
+<rect x="1" y="1" width="418" height="218" rx="17" fill="url(#bg)" stroke="#4A4168" stroke-width="1.2"/>
+<rect x="2" y="2" width="416" height="216" rx="16" fill="none" stroke="url(#border)" stroke-width="2" stroke-dasharray="68 210" stroke-linecap="round" opacity=".85">
+  <animate attributeName="stroke-dashoffset" from="0" to="-556" dur="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".45;1;.45" dur="4s" repeatCount="indefinite"/>
 </rect>
-<circle cx="47" cy="157" r="6" fill="#FB7185" filter="url(#glow)"><animate attributeName="r" values="5;7;5" dur="1.4s" repeatCount="indefinite"/></circle>
-<text x="232" y="47" fill="#A78BFA" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2">GAME 01 / CLASSIC MODE</text>
-<text x="232" y="83" fill="#F3F0FF" font-family="Arial,sans-serif" font-size="27" font-weight="800">NEON SNAKE</text>
-<text x="232" y="109" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="12">Collect pixels. Grow longer.</text>
-<text x="232" y="127" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="12">Avoid the walls. Beat your best.</text>
-<path d="M232 148H393" stroke="#343B55"/>
-<rect x="232" y="163" width="108" height="28" rx="8" fill="#A78BFA" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".55"/>
-<text x="286" y="181" text-anchor="middle" fill="#D9CCFF" font-family="monospace" font-size="10" font-weight="700">PLAY IN BROWSER</text>
+
+<rect x="18" y="18" width="188" height="184" rx="11" fill="#0B1020" stroke="#303A57"/>
+<g clip-path="url(#boardClip)" stroke="#25304A" stroke-width=".7" opacity=".8">
+  <path d="M31 29V191M51 29V191M71 29V191M91 29V191M111 29V191M131 29V191M151 29V191M171 29V191M191 29V191"/>
+  <path d="M29 39H195M29 58H195M29 77H195M29 96H195M29 115H195M29 134H195M29 153H195M29 172H195M29 191H195"/>
+  <rect x="18" y="18" width="188" height="184" fill="url(#scan)" stroke="none" opacity=".4">
+    <animate attributeName="y" values="4;190;4" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+
+<!-- Floating snake body with a traveling light pulse -->
+<g filter="url(#glow)">
+  <animateTransform attributeName="transform" type="translate" values="0 1;0 -3;0 1;0 3;0 1" dur="4s" repeatCount="indefinite"/>
+  <g fill="#38BDF8">
+    <rect x="49" y="67" width="16" height="16" rx="4"><animate attributeName="opacity" values=".72;1;.72" dur="2.5s" begin="0s" repeatCount="indefinite"/></rect>
+    <rect x="67" y="67" width="16" height="16" rx="4"><animate attributeName="opacity" values=".72;1;.72" dur="2.5s" begin=".15s" repeatCount="indefinite"/></rect>
+    <rect x="85" y="67" width="16" height="16" rx="4"><animate attributeName="opacity" values=".72;1;.72" dur="2.5s" begin=".3s" repeatCount="indefinite"/></rect>
+    <rect x="103" y="67" width="16" height="16" rx="4"><animate attributeName="opacity" values=".72;1;.72" dur="2.5s" begin=".45s" repeatCount="indefinite"/></rect>
+    <rect x="103" y="85" width="16" height="16" rx="4"><animate attributeName="opacity" values=".72;1;.72" dur="2.5s" begin=".6s" repeatCount="indefinite"/></rect>
+    <rect x="103" y="103" width="16" height="16" rx="4"><animate attributeName="opacity" values=".72;1;.72" dur="2.5s" begin=".75s" repeatCount="indefinite"/></rect>
+    <rect x="121" y="103" width="16" height="16" rx="4"><animate attributeName="opacity" values=".72;1;.72" dur="2.5s" begin=".9s" repeatCount="indefinite"/></rect>
+  </g>
+  <rect x="139" y="103" width="16" height="16" rx="4" fill="#A78BFA">
+    <animate attributeName="fill" values="#A78BFA;#38BDF8;#A78BFA" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;.68;1" dur="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="149" cy="108" r="1.6" fill="#F5F3FF"/>
+  <circle cx="149" cy="115" r="1.6" fill="#F5F3FF"/>
+</g>
+
+<!-- Food pixel -->
+<circle cx="47" cy="157" r="6" fill="#F0A7C0" filter="url(#glow)">
+  <animate attributeName="r" values="5;7;5" dur="1.5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".75;1;.75" dur="1.5s" repeatCount="indefinite"/>
+</circle>
+<circle cx="47" cy="157" r="10" fill="none" stroke="#F0A7C0" stroke-width="1" opacity="0">
+  <animate attributeName="r" values="7;16;7" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".55;0;.55" dur="2s" repeatCount="indefinite"/>
+</circle>
+
+<!-- Sparkles -->
+<g fill="#C4B5FD">
+  <rect x="35" y="43" width="3" height="3"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></rect>
+  <rect x="177" y="151" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="2.7s" repeatCount="indefinite"/></rect>
+  <rect x="67" y="178" width="2.5" height="2.5"><animate attributeName="opacity" values=".15;.9;.15" dur="2.3s" repeatCount="indefinite"/></rect>
+</g>
+
+<text x="228" y="47" fill="#A78BFA" font-family="monospace" font-size="9.5" font-weight="700" letter-spacing="1.7">GAME 01 / CLASSIC MODE</text>
+<text x="228" y="82" fill="#F3F0FF" font-family="Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="-.4">NEON SNAKE</text>
+<text x="228" y="108" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="11.5">Collect pixels. Grow longer.</text>
+<text x="228" y="126" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="11.5">Avoid the walls. Beat your best.</text>
+<path d="M228 148H393" stroke="#343B55"/>
+<rect x="228" y="163" width="112" height="28" rx="8" fill="#A78BFA" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".65">
+  <animate attributeName="stroke-opacity" values=".3;.95;.3" dur="2.8s" repeatCount="indefinite"/>
+</rect>
+<text x="284" y="181" text-anchor="middle" fill="#D9CCFF" font-family="monospace" font-size="9.5" font-weight="700">PLAY GAME ↗</text>
 <text x="392" y="205" text-anchor="end" fill="#71809A" font-family="monospace" font-size="8" letter-spacing="1">SNAKE / 01</text>
 </svg>
