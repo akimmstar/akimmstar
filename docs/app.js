@@ -157,61 +157,165 @@ document.addEventListener('keydown', (event) => {
 document.querySelectorAll('[data-dir]').forEach(button => button.addEventListener('click', () => changeDirection(button.dataset.dir)));
 initSnake();
 
-// MEMORY MATCH — shuffled cards, guarded asynchronous flip resolution.
-const icons = ['HTML','CSS','PY','SQL','JS','GIT','API','DB'];
+// MEMORY MATCH — a classic playing-card pairs game.
+const PLAYING_CARDS = [
+  { code: 'AS', rank: 'A', suit: '♠', name: 'Ace of Spades', color: 'black' },
+  { code: 'KH', rank: 'K', suit: '♥', name: 'King of Hearts', color: 'red' },
+  { code: 'QD', rank: 'Q', suit: '♦', name: 'Queen of Diamonds', color: 'red' },
+  { code: 'JC', rank: 'J', suit: '♣', name: 'Jack of Clubs', color: 'black' },
+  { code: '10S', rank: '10', suit: '♠', name: 'Ten of Spades', color: 'black' },
+  { code: '9H', rank: '9', suit: '♥', name: 'Nine of Hearts', color: 'red' },
+  { code: '8D', rank: '8', suit: '♦', name: 'Eight of Diamonds', color: 'red' },
+  { code: '7C', rank: '7', suit: '♣', name: 'Seven of Clubs', color: 'black' }
+];
+
 let memory = { deck: [], first: null, second: null, locked: false, moves: 0, pairs: 0, timer: null };
+
 function updateMemoryScores() {
   $('memory-moves').textContent = String(memory.moves).padStart(2, '0');
   $('memory-pairs').textContent = `${memory.pairs}/8`;
 }
+
+function createPlayingCardCorner(card, position) {
+  const corner = document.createElement('span');
+  corner.className = `playing-card-corner ${position}`;
+
+  const rank = document.createElement('span');
+  rank.className = 'playing-card-rank';
+  rank.textContent = card.rank;
+
+  const suit = document.createElement('span');
+  suit.className = 'playing-card-mini-suit';
+  suit.textContent = card.suit;
+
+  corner.append(rank, suit);
+  return corner;
+}
+
+function createPlayingCardFace(card) {
+  const face = document.createElement('span');
+  face.className = 'playing-card-face';
+  face.setAttribute('aria-hidden', 'true');
+
+  const suit = document.createElement('span');
+  suit.className = 'playing-card-suit';
+  suit.textContent = card.suit;
+
+  face.append(
+    createPlayingCardCorner(card, 'top'),
+    suit,
+    createPlayingCardCorner(card, 'bottom')
+  );
+  return face;
+}
+
+function createPlayingCardBack() {
+  const back = document.createElement('span');
+  back.className = 'memory-card-back';
+  back.setAttribute('aria-hidden', 'true');
+
+  const emblem = document.createElement('span');
+  emblem.className = 'memory-card-back-emblem';
+  emblem.textContent = '✦';
+
+  back.appendChild(emblem);
+  return back;
+}
+
 function newMemory() {
   if (memory.timer) clearTimeout(memory.timer);
-  memory = { deck: [...icons, ...icons].map((symbol, index) => ({ symbol, id: index, matched: false, revealed: false })), first: null, second: null, locked: false, moves: 0, pairs: 0, timer: null };
+  memory = {
+    deck: [...PLAYING_CARDS, ...PLAYING_CARDS].map((card, index) => ({
+      ...card,
+      id: index,
+      matched: false,
+      revealed: false
+    })),
+    first: null,
+    second: null,
+    locked: false,
+    moves: 0,
+    pairs: 0,
+    timer: null
+  };
+
   for (let i = memory.deck.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [memory.deck[i], memory.deck[j]] = [memory.deck[j], memory.deck[i]];
   }
+
   $('memory-win').textContent = '';
-  updateMemoryScores(); renderMemory();
+  updateMemoryScores();
+  renderMemory();
 }
+
 function renderMemory() {
   const grid = $('memory-grid');
   grid.replaceChildren();
+
   memory.deck.forEach((card, index) => {
     const button = document.createElement('button');
-    button.type = 'button'; button.className = 'memory-card';
+    button.type = 'button';
+    button.className = 'memory-card';
+
     const faceUp = card.revealed || card.matched;
-    button.textContent = faceUp ? card.symbol : '?';
-    button.setAttribute('aria-label', faceUp ? `Card ${index + 1}: ${card.symbol}` : `Card ${index + 1}: hidden`);
-    button.classList.toggle('flipped', faceUp);
+    button.setAttribute(
+      'aria-label',
+      faceUp ? `Card ${index + 1}: ${card.name}` : `Card ${index + 1}: hidden playing card`
+    );
+
+    if (faceUp) {
+      button.classList.add('flipped', card.color === 'red' ? 'red-suit' : 'black-suit');
+      button.appendChild(createPlayingCardFace(card));
+    } else {
+      button.appendChild(createPlayingCardBack());
+    }
+
     button.classList.toggle('matched', card.matched);
     button.disabled = card.matched || card.revealed || memory.locked;
     button.addEventListener('click', () => flipMemory(index));
     grid.appendChild(button);
   });
 }
+
 function flipMemory(index) {
   const card = memory.deck[index];
   if (memory.locked || card.revealed || card.matched) return;
+
   card.revealed = true;
-  if (memory.first === null) memory.first = index;
-  else {
-    memory.second = index; memory.moves++;
+  if (memory.first === null) {
+    memory.first = index;
+  } else {
+    memory.second = index;
+    memory.moves++;
+
     const first = memory.deck[memory.first];
-    if (first.symbol === card.symbol) {
-      first.matched = true; card.matched = true; memory.pairs++;
-      memory.first = null; memory.second = null;
-      if (memory.pairs === 8) $('memory-win').textContent = `🏆 PERFECT! Completed in ${memory.moves} moves!`;
+    if (first.code === card.code) {
+      first.matched = true;
+      card.matched = true;
+      memory.pairs++;
+      memory.first = null;
+      memory.second = null;
+
+      if (memory.pairs === PLAYING_CARDS.length) {
+        $('memory-win').textContent = `🏆 PERFECT! Completed in ${memory.moves} moves!`;
+      }
     } else {
       memory.locked = true;
       memory.timer = setTimeout(() => {
-        first.revealed = false; card.revealed = false;
-        memory.first = null; memory.second = null; memory.locked = false;
-        memory.timer = null; renderMemory();
+        first.revealed = false;
+        card.revealed = false;
+        memory.first = null;
+        memory.second = null;
+        memory.locked = false;
+        memory.timer = null;
+        renderMemory();
       }, 850);
     }
   }
-  updateMemoryScores(); renderMemory();
+
+  updateMemoryScores();
+  renderMemory();
 }
 $('memory-restart').addEventListener('click', newMemory);
 newMemory();
