@@ -119,35 +119,25 @@
 
 <div align="center">
 
-**⚡ GitHub Overview**
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/overview.dark.svg" />
   <img src="assets/profile/overview.light.svg" width="100%" alt="GitHub overview statistics" />
 </picture>
-
-**📈 Contribution Momentum**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/momentum.dark.svg" />
   <img src="assets/profile/momentum.light.svg" width="100%" alt="GitHub contribution momentum" />
 </picture>
 
-**🔥 Contribution Streak & Calendar**
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contributions.dark.svg" />
   <img src="assets/profile/contributions.light.svg" width="100%" alt="GitHub contribution streak and calendar" />
 </picture>
 
-**💻 Most Used Programming Languages**
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/languages.dark.svg" />
   <img src="assets/profile/languages.light.svg" width="100%" alt="Programming language statistics" />
 </picture>
-
-**📦 Repository Statistics**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/repositories.dark.svg" />
