@@ -1,41 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-labelledby="title desc">
-<title id="title">Developer Memory Match — Arcade Game 02</title>
-<desc id="desc">A set of glowing memory cards with HTML, CSS, SQL and Python labels for a developer-themed matching game.</desc>
+<title id="title">Dev Memory Match — Animated Arcade Game 02</title>
+<desc id="desc">Technology memory cards gently float, rotate, and light up in a dark violet and cyan arcade scene.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#111A2C"/></linearGradient>
- <linearGradient id="border" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
- <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset=".6" stop-color="#101827"/><stop offset="1" stop-color="#15102B"/></linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".5"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="gridClip"><rect x="18" y="18" width="188" height="184" rx="11"/></clipPath>
 </defs>
-<rect x="1" y="1" width="418" height="218" rx="17" fill="url(#bg)" stroke="#3B4C68" stroke-width="1.4"/>
+
+<rect x="1" y="1" width="418" height="218" rx="17" fill="url(#bg)" stroke="#3B4C68" stroke-width="1.2"/>
+<rect x="2" y="2" width="416" height="216" rx="16" fill="none" stroke="url(#border)" stroke-width="2" stroke-dasharray="82 190" stroke-linecap="round" opacity=".9">
+  <animate attributeName="stroke-dashoffset" from="0" to="-544" dur="9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".35;1;.35" dur="4.6s" repeatCount="indefinite"/>
+</rect>
 <rect x="18" y="18" width="188" height="184" rx="11" fill="#0B1020" stroke="#303A57"/>
-<g font-family="monospace" font-size="11" font-weight="800" text-anchor="middle">
- <g transform="translate(30 31)">
-  <rect width="48" height="57" rx="7" fill="#242047" stroke="#A78BFA"/><text x="24" y="33" fill="#D9CCFF">HTML</text>
- </g>
- <g transform="translate(86 31)">
-  <rect width="48" height="57" rx="7" fill="#123047" stroke="#38BDF8"/><text x="24" y="33" fill="#B8ECFF">CSS</text>
- </g>
- <g transform="translate(142 31)">
-  <rect width="48" height="57" rx="7" fill="#1C2540" stroke="#6477BD"/><text x="24" y="33" fill="#C6D3FF">SQL</text>
- </g>
- <g transform="translate(30 99)">
-  <rect width="48" height="57" rx="7" fill="#17332C" stroke="#4BC7A5"/><text x="24" y="33" fill="#B9FFE6">PY</text>
- </g>
- <g transform="translate(86 99)">
-  <rect width="48" height="57" rx="7" fill="#352C19" stroke="#E6C46B"/><text x="24" y="33" fill="#FFEDB3">JS</text>
- </g>
- <g transform="translate(142 99)">
-  <rect width="48" height="57" rx="7" fill="#1B2030" stroke="#A78BFA"/><text x="24" y="33" fill="#D9CCFF">GIT</text>
- </g>
+
+<!-- Cards float independently with staggered timing -->
+<g font-family="monospace" font-size="10.5" font-weight="800" text-anchor="middle">
+  <g transform="translate(30 31)">
+    <animateTransform attributeName="transform" type="translate" values="30 31;30 28;30 31;30 33;30 31" dur="4s" repeatCount="indefinite"/>
+    <rect width="48" height="57" rx="7" fill="#242047" stroke="#A78BFA" stroke-width="1.2" filter="url(#glow)">
+      <animate attributeName="stroke-opacity" values=".5;1;.5" dur="2.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="4" y="4" width="40" height="49" rx="5" fill="none" stroke="#D9CCFF" stroke-opacity=".1"/>
+    <text x="24" y="33" fill="#D9CCFF">HTML</text>
+  </g>
+  <g transform="translate(86 31)">
+    <animateTransform attributeName="transform" type="translate" values="86 31;86 34;86 31;86 28;86 31" dur="4.4s" repeatCount="indefinite"/>
+    <rect width="48" height="57" rx="7" fill="#123047" stroke="#38BDF8" stroke-width="1.2" filter="url(#glow)">
+      <animate attributeName="stroke-opacity" values=".55;1;.55" dur="2.8s" begin=".2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="4" y="4" width="40" height="49" rx="5" fill="none" stroke="#B8ECFF" stroke-opacity=".1"/>
+    <text x="24" y="33" fill="#B8ECFF">CSS</text>
+  </g>
+  <g transform="translate(142 31)">
+    <animateTransform attributeName="transform" type="translate" values="142 31;142 28;142 31;142 34;142 31" dur="3.8s" repeatCount="indefinite"/>
+    <rect width="48" height="57" rx="7" fill="#1C2540" stroke="#6477BD" stroke-width="1.2" filter="url(#glow)">
+      <animate attributeName="stroke-opacity" values=".45;1;.45" dur="2.4s" begin=".5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="4" y="4" width="40" height="49" rx="5" fill="none" stroke="#C6D3FF" stroke-opacity=".1"/>
+    <text x="24" y="33" fill="#C6D3FF">SQL</text>
+  </g>
+  <g transform="translate(30 99)">
+    <animateTransform attributeName="transform" type="translate" values="30 99;30 102;30 99;30 96;30 99" dur="4.2s" repeatCount="indefinite"/>
+    <rect width="48" height="57" rx="7" fill="#17332C" stroke="#4BC7A5" stroke-width="1.2" filter="url(#glow)">
+      <animate attributeName="stroke-opacity" values=".5;1;.5" dur="2.9s" begin=".4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="4" y="4" width="40" height="49" rx="5" fill="none" stroke="#B9FFE6" stroke-opacity=".1"/>
+    <text x="24" y="33" fill="#B9FFE6">PY</text>
+  </g>
+  <g transform="translate(86 99)">
+    <animateTransform attributeName="transform" type="translate" values="86 99;86 96;86 99;86 102;86 99" dur="4.6s" repeatCount="indefinite"/>
+    <rect width="48" height="57" rx="7" fill="#352C19" stroke="#E6C46B" stroke-width="1.2" filter="url(#glow)">
+      <animate attributeName="stroke-opacity" values=".45;1;.45" dur="2.7s" begin=".8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="4" y="4" width="40" height="49" rx="5" fill="none" stroke="#FFEDB3" stroke-opacity=".1"/>
+    <text x="24" y="33" fill="#FFEDB3">JS</text>
+  </g>
+  <g transform="translate(142 99)">
+    <animateTransform attributeName="transform" type="translate" values="142 99;142 102;142 99;142 96;142 99" dur="4.1s" repeatCount="indefinite"/>
+    <rect width="48" height="57" rx="7" fill="#1B2030" stroke="#A78BFA" stroke-width="1.2" filter="url(#glow)">
+      <animate attributeName="stroke-opacity" values=".5;1;.5" dur="2.5s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="4" y="4" width="40" height="49" rx="5" fill="none" stroke="#D9CCFF" stroke-opacity=".1"/>
+    <text x="24" y="33" fill="#D9CCFF">GIT</text>
+  </g>
 </g>
-<g fill="#38BDF8" filter="url(#glow)"><circle cx="198" cy="28" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="28" cy="180" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle></g>
-<text x="232" y="47" fill="#38BDF8" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2">GAME 02 / BRAIN MODE</text>
-<text x="232" y="83" fill="#F3F0FF" font-family="Arial,sans-serif" font-size="25" font-weight="800">DEV MEMORY</text>
-<text x="232" y="109" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="12">Flip cards. Find matching pairs.</text>
-<text x="232" y="127" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="12">Test your memory with tech icons.</text>
-<path d="M232 148H393" stroke="#343B55"/>
-<rect x="232" y="163" width="108" height="28" rx="8" fill="#38BDF8" fill-opacity=".13" stroke="#38BDF8" stroke-opacity=".55"/>
-<text x="286" y="181" text-anchor="middle" fill="#B8ECFF" font-family="monospace" font-size="10" font-weight="700">PLAY IN BROWSER</text>
+
+<!-- A light sweep passes over the card board -->
+<g clip-path="url(#gridClip)">
+  <rect x="18" y="18" width="188" height="184" fill="url(#scan)" opacity=".42">
+    <animate attributeName="x" values="-188;206;-188" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<g fill="#38BDF8" filter="url(#glow)">
+  <circle cx="198" cy="28" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
+  <circle cx="28" cy="180" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
+  <circle cx="194" cy="180" r="2"><animate attributeName="opacity" values=".1;.9;.1" dur="2.5s" repeatCount="indefinite"/></circle>
+</g>
+
+<text x="228" y="47" fill="#38BDF8" font-family="monospace" font-size="9.5" font-weight="700" letter-spacing="1.7">GAME 02 / BRAIN MODE</text>
+<text x="228" y="82" fill="#F3F0FF" font-family="Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-.5">DEV MEMORY</text>
+<text x="228" y="108" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="11.5">Flip cards. Find matching pairs.</text>
+<text x="228" y="126" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="11.5">Match the tech-stack icons.</text>
+<path d="M228 148H393" stroke="#343B55"/>
+<rect x="228" y="163" width="112" height="28" rx="8" fill="#38BDF8" fill-opacity=".13" stroke="#38BDF8" stroke-opacity=".55">
+  <animate attributeName="stroke-opacity" values=".3;.95;.3" dur="3s" repeatCount="indefinite"/>
+</rect>
+<text x="284" y="181" text-anchor="middle" fill="#B8ECFF" font-family="monospace" font-size="9.5" font-weight="700">PLAY GAME ↗</text>
 <text x="392" y="205" text-anchor="end" fill="#71809A" font-family="monospace" font-size="8" letter-spacing="1">MEMORY / 02</text>
 </svg>
