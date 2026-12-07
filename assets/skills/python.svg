@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="128" viewBox="0 0 112 128" role="img" aria-labelledby="title">
+  <title id="title">Python floating skill item</title>
+  <rect x="7" y="5" width="98" height="112" rx="18" fill="#0D1117" stroke="#3776AB" stroke-width="1.4" stroke-opacity="0.48"/>
+  <rect x="10" y="8" width="92" height="106" rx="15" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+  <circle cx="56" cy="54" r="25" fill="#3776AB" opacity="0.07">
+    <animate attributeName="r" values="23;30;23" dur="3.8s" begin="0.00s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.035;0.13;0.035" dur="3.8s" begin="0.00s" repeatCount="indefinite"/>
+  </circle>
+  <ellipse cx="56" cy="94" rx="18" ry="3.6" fill="#3776AB" opacity="0.25">
+    <animate attributeName="rx" values="18;12;18" dur="3.00s" begin="0.00s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.24;0.08;0.24" dur="3.00s" begin="0.00s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 2;0 -6;0 2" dur="3.00s" begin="0.00s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="-8 56 54;8 56 54;-8 56 54" dur="5.40s" begin="0.00s" repeatCount="indefinite"/>
+    <g transform="translate(39.2 37.2) scale(1.4)">
+      <path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="none" stroke="#3776AB" stroke-width="1.7" stroke-linejoin="round" opacity="0.28" />
+      <path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#3776AB" />
+    </g>
+  </g>
+  <g fill="#3776AB">
+    <rect x="22" y="29" width="3" height="3" opacity="0.8">
+      <animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.2s" begin="0.00s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="84" y="42" width="3" height="3" opacity="0.65">
+      <animate attributeName="opacity" values="0.1;0.85;0.1" dur="2.8s" begin="0.50s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="27" y="73" width="2.5" height="2.5" opacity="0.65">
+      <animate attributeName="opacity" values="0.1;0.8;0.1" dur="2.5s" begin="0.90s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="56" y="105" text-anchor="middle" fill="#E6EDF3" font-family="Arial, sans-serif" font-size="9.4" font-weight="600" letter-spacing="0.15">Python</text>
+</svg>
