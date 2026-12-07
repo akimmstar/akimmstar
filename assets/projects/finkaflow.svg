@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-labelledby="t d">
+<title id="t">FinKaFlow project card</title>
+<desc id="d">FinKaFlow personal finance tracker with its F star brand mark, calm cream and sage colors, and a live application call to action.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17251F"/><stop offset="1" stop-color="#0D1514"/></linearGradient>
+  <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D8E6C8"/><stop offset="1" stop-color="#A9C29A"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#C8DDBB" stop-opacity=".22"/><stop offset="1" stop-color="#C8DDBB" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="418" height="218" rx="17" fill="url(#bg)" stroke="#8EA98B" stroke-opacity=".58" stroke-width="1.4"/>
+<circle cx="65" cy="98" r="92" fill="url(#glow)"/>
+<path d="M0 176C75 135 128 202 204 167s141-48 216-7v60H0z" fill="#A9C29A" opacity=".045"/>
+<rect x="26" y="55" width="92" height="92" rx="24" fill="#DCE8D1" fill-opacity=".09" stroke="#C7D8B9" stroke-opacity=".42"/>
+<text x="44" y="119" font-family="Georgia,serif" font-size="61" font-weight="700" fill="url(#mark)">F</text>
+<path d="M96 75l4.5 9.2 10.1 1.5-7.3 7.1 1.7 10-9-4.8-9 4.8 1.7-10-7.3-7.1 10.1-1.5z" fill="#E3C68F"/>
+<circle cx="96" cy="87" r="22" fill="none" stroke="#E3C68F" stroke-opacity=".24"/>
+<text x="143" y="70" fill="#B7CBAA" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.2">PERSONAL FINANCE TRACKER</text>
+<text x="143" y="105" fill="#F0F3E8" font-family="Arial,sans-serif" font-size="27" font-weight="700">FinKaFlow</text>
+<text x="143" y="129" fill="#B8C5B4" font-family="Arial,sans-serif" font-size="12">A little clarity, a little calm.</text>
+<path d="M143 145h243" stroke="#526B57" stroke-opacity=".58"/>
+<text x="143" y="166" fill="#DCE8D1" font-family="Arial,sans-serif" font-size="11">Income · Expenses · Monthly insights</text>
+<rect x="143" y="181" width="135" height="25" rx="12.5" fill="#DCE8D1"/>
+<text x="210.5" y="197.5" text-anchor="middle" fill="#17251F" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".5">OPEN LIVE APP ↗</text>
+<text x="390" y="200" text-anchor="end" fill="#91A78B" font-family="monospace" font-size="8" letter-spacing="1">01 / FINANCE</text>
+</svg>
