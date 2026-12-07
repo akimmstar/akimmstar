@@ -14,38 +14,107 @@
 
 ---
 
-### 👨‍💻 About Me
+### 🧭 Profile & Experience
 
-- 🎓 Information Systems Student at UIN Imam Bonjol Padang
-- 🎯 Career Interest: Data Engineering & Analytics
-- 🌱 Currently Learning: Python, SQL, Web Development, and Databases
-- 📍 Based in: Padang, Indonesia
-- 💻 Interested in building applications and exploring data.
-
-### 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode&theme=dark" alt="Technology stack" />
-
-</div>
-
-> These technologies represent tools I use or am currently learning.
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👨‍💻 About Me</h3>
+      <p>
+        🎓 Information Systems Student<br/>
+        <strong>UIN Imam Bonjol Padang</strong>
+      </p>
+      <p>
+        🎯 <strong>Career Interest</strong><br/>
+        Data Engineering &amp; Analytics
+      </p>
+      <p>
+        🌱 <strong>Currently Learning</strong><br/>
+        Python, SQL, Web Development &amp; Databases
+      </p>
+      <p>
+        📍 <strong>Location</strong><br/>
+        Padang, Indonesia
+      </p>
+      <p>
+        💻 I enjoy building useful applications and exploring data.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 Experience &amp; Certifications</h3>
+      <p><strong>IT Support Internship · 4 Months</strong></p>
+      <ul>
+        <li>Computer assembly and laptop installation.</li>
+        <li>Assisted with Starlink equipment installation.</li>
+        <li>Assisted technicians with router network troubleshooting.</li>
+      </ul>
+      <p><strong>🏅 BNSP Certifications</strong></p>
+      <ul>
+        <li>Junior Technical Support</li>
+        <li>Junior Technical Support Pusat Data</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 💼 Experience & Certifications
+### 🛠️ Tech Stack &amp; Tools
 
-**IT Support Internship — 4 Months**
+<div align="center">
 
-- Computer assembly and laptop installation.
-- Assisted with Starlink equipment installation.
-- Assisted technicians with router network troubleshooting.
+<p><strong>Floating skill items · Click an icon to open its official website</strong></p>
 
-**BNSP Certifications**
+<table align="center" cellpadding="10" cellspacing="6">
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://www.python.org/" title="Python official website">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/skills/python.svg" width="96" alt="Python — official website"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://www.mysql.com/" title="MySQL official website">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/skills/mysql.svg" width="96" alt="MySQL — official website"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML documentation">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/skills/html5.svg" width="96" alt="HTML5 — documentation"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS documentation">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/skills/css.svg" width="96" alt="CSS — documentation"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript documentation">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/skills/javascript.svg" width="96" alt="JavaScript — documentation"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://git-scm.com/" title="Git official website">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/skills/git.svg" width="96" alt="Git — official website"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/" title="GitHub official website">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/skills/github.svg" width="96" alt="GitHub — official website"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://code.visualstudio.com/" title="Visual Studio Code official website">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/skills/vscode.svg" width="96" alt="Visual Studio Code — official website"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
-- Junior Technical Support
-- Junior Technical Support Pusat Data
+<p><sub>These icons represent tools I use or am currently learning. The floating and glow effects are self-contained SVG animations hosted in this repository.</sub></p>
+
+</div>
 
 ---
 
