@@ -3,48 +3,153 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="theme-color" content="#0b0e1a" />
-  <meta name="description" content="Luqman's Developer Arcade: play Snake and Memory Match." />
+  <meta name="theme-color" content="#0D1117" />
+  <meta name="description" content="Luqman's Developer Arcade: play Neon Snake and Dev Memory Match." />
   <title>Developer Arcade | akimmstar</title>
   <link rel="stylesheet" href="./styles.css" />
   <script src="./app.js" defer></script>
 </head>
 <body>
   <div class="grid-glow" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
   <div class="shell">
     <header class="topbar">
-      <a class="brand" href="https://github.com/akimmstar" target="_blank" rel="noopener noreferrer"><span class="brand-icon">✳</span> AKIMMSTAR<span class="subbrand">.ARCADE</span></a>
-      <a class="github-link" href="https://github.com/akimmstar" target="_blank" rel="noopener noreferrer">↗ GitHub Profile</a>
+      <a class="brand" href="https://github.com/akimmstar" target="_blank" rel="noopener noreferrer" aria-label="Akimmstar GitHub profile">
+        <span class="brand-icon" aria-hidden="true">👾</span>
+        <span>AKIMMSTAR<span class="subbrand">.ARCADE</span></span>
+      </a>
+      <a class="github-link" href="https://github.com/akimmstar" target="_blank" rel="noopener noreferrer">
+        <span aria-hidden="true">↗</span> VIEW PROFILE
+      </a>
     </header>
 
     <main>
-      <section class="hero">
-        <p class="eyebrow"><span class="live-dot"></span> DEVELOPER PLAYGROUND / V1.0</p>
-        <h1>CODE. <span>PLAY.</span><br>REPEAT<span class="cursor">_</span></h1>
-        <p class="lead">A little arcade corner, crafted with HTML, CSS & JavaScript.<br>Choose a game and have fun! 🎮</p>
-        <div class="hero-tags"><span>⚡ NO INSTALL</span><span>⌨ KEYBOARD READY</span><span>📱 MOBILE FRIENDLY</span></div>
+      <section class="hero" aria-labelledby="arcade-title">
+        <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+        <p class="eyebrow"><span class="live-dot"></span> DEVELOPER PLAYGROUND / V2.0</p>
+        <h1 id="arcade-title">CODE. <span>PLAY.</span><br>LEVEL UP<span class="cursor">_</span></h1>
+        <p class="lead">Two mini games, one developer playground.<br>Take a break, sharpen your focus, and have fun.</p>
+        <div class="hero-tags" aria-label="Arcade features">
+          <span>⚡ NO INSTALL</span>
+          <span>⌨ KEYBOARD + TOUCH</span>
+          <span>📱 RESPONSIVE</span>
+        </div>
+        <div class="hero-footnote"><span class="pulse-bar"></span> BUILT WITH HTML · CSS · JAVASCRIPT</div>
       </section>
 
       <section class="arcade" aria-label="Mini games">
-        <div class="section-head"><div><p class="kicker">// SELECT A GAME</p><h2>Arcade Library <span>02 GAMES</span></h2></div><span class="online-indicator">● ALL SYSTEMS ONLINE</span></div>
-        <div class="tabs" role="tablist" aria-label="Pilih permainan">
-          <button class="tab active" id="tab-snake" role="tab" aria-selected="true" aria-controls="panel-snake"><span class="emoji">🐍</span><span>SNAKE<span class="tab-sub">CLASSIC ARCADE</span></span></button>
-          <button class="tab" id="tab-memory" role="tab" aria-selected="false" aria-controls="panel-memory"><span class="emoji">🧠</span><span>MEMORY MATCH<span class="tab-sub">BRAIN CHALLENGE</span></span></button>
+        <div class="section-head">
+          <div>
+            <p class="kicker">// SELECT YOUR GAME</p>
+            <h2>Arcade Library <span>02 GAMES</span></h2>
+          </div>
+          <span class="online-indicator"><i></i> ALL SYSTEMS ONLINE</span>
         </div>
+
+        <div class="tabs" role="tablist" aria-label="Choose a game">
+          <button class="tab active" id="tab-snake" type="button" role="tab" aria-selected="true" aria-controls="panel-snake">
+            <span class="tab-index">01</span>
+            <span class="emoji" aria-hidden="true">🐍</span>
+            <span class="tab-copy">NEON SNAKE<span class="tab-sub">CLASSIC REFLEX GAME</span></span>
+            <span class="tab-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="tab" id="tab-memory" type="button" role="tab" aria-selected="false" aria-controls="panel-memory">
+            <span class="tab-index">02</span>
+            <span class="emoji" aria-hidden="true">🧠</span>
+            <span class="tab-copy">DEV MEMORY MATCH<span class="tab-sub">TECH-STACK BRAIN GAME</span></span>
+            <span class="tab-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
         <section class="game-panel" id="panel-snake" role="tabpanel" aria-labelledby="tab-snake">
-          <div class="game-top"><div><div class="game-label">GAME 01 / ENDLESS</div><h3>🐍 Neon Snake</h3><p>Eat the pixels. Avoid the walls. Beat your best score.</p></div><div class="scoreboards"><div class="score"><small>SCORE</small><strong id="snake-score">000</strong></div><div class="score"><small>BEST</small><strong id="snake-best">000</strong></div></div></div>
-          <div class="snake-area"><div class="canvas-wrap"><canvas id="snake-canvas" width="360" height="360" aria-label="Snake game grid"></canvas><div id="snake-overlay" class="game-overlay"><div class="overlay-symbol">🐍</div><strong id="snake-overlay-title">READY, PLAYER ONE?</strong><span id="snake-overlay-subtitle">Press START to begin</span></div></div><aside class="instructions"><span class="instructions-title">HOW TO PLAY_</span><p>Collect the pink pixels to grow. Every snack earns <strong>+10 points</strong>.</p><div class="key-demo"><kbd>↑</kbd><div><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></div></div><p>Arrow keys / WASD to move.<br>Press <kbd>SPACE</kbd> to pause.</p><div class="mini-badge">🏆 PERSONAL BEST SAVED</div></aside></div>
-          <div class="game-controls"><button class="primary-button" id="snake-start">▶ START GAME</button><button class="outline-button" id="snake-pause">Ⅱ PAUSE</button><button class="outline-button" id="snake-reset">↻ RESET</button></div>
-          <div class="touch-controls" aria-label="Kontrol layar sentuh"><button data-dir="up" aria-label="Atas">↑</button><div><button data-dir="left" aria-label="Kiri">←</button><button data-dir="down" aria-label="Bawah">↓</button><button data-dir="right" aria-label="Kanan">→</button></div></div>
+          <div class="game-top">
+            <div>
+              <div class="game-label">GAME 01 / CLASSIC MODE</div>
+              <h3>🐍 Neon Snake</h3>
+              <p>Collect the pixels. Grow longer. Beat your personal best.</p>
+            </div>
+            <div class="scoreboards" aria-label="Snake scores">
+              <div class="score"><small>SCORE</small><strong id="snake-score">000</strong></div>
+              <div class="score"><small>BEST</small><strong id="snake-best">000</strong></div>
+            </div>
+          </div>
+
+          <div class="snake-area">
+            <div class="canvas-wrap">
+              <canvas id="snake-canvas" width="360" height="360" aria-label="Snake game grid"></canvas>
+              <div id="snake-overlay" class="game-overlay">
+                <div class="overlay-symbol">🐍</div>
+                <strong id="snake-overlay-title">READY, PLAYER ONE?</strong>
+                <span id="snake-overlay-subtitle">Press START to begin</span>
+              </div>
+            </div>
+            <aside class="instructions">
+              <span class="instructions-title">HOW TO PLAY_</span>
+              <p>Collect the glowing pixels to grow. Every snack earns <strong>+10 points</strong>.</p>
+              <div class="key-demo" aria-label="Arrow key controls">
+                <kbd>↑</kbd>
+                <div><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></div>
+              </div>
+              <p>Use arrow keys or WASD to move.<br>Press <kbd>SPACE</kbd> to pause.</p>
+              <div class="mini-badge">🏆 PERSONAL BEST SAVED</div>
+            </aside>
+          </div>
+
+          <div class="game-controls">
+            <button class="primary-button" id="snake-start" type="button">▶ START GAME</button>
+            <button class="outline-button" id="snake-pause" type="button">Ⅱ PAUSE</button>
+            <button class="outline-button" id="snake-reset" type="button">↻ RESET</button>
+          </div>
+
+          <div class="touch-controls" aria-label="Touch controls">
+            <p>TOUCH CONTROLS</p>
+            <button data-dir="up" type="button" aria-label="Move up">↑</button>
+            <div>
+              <button data-dir="left" type="button" aria-label="Move left">←</button>
+              <button data-dir="down" type="button" aria-label="Move down">↓</button>
+              <button data-dir="right" type="button" aria-label="Move right">→</button>
+            </div>
+          </div>
         </section>
-        <section class="game-panel hidden" id="panel-memory" role="tabpanel" aria-labelledby="tab-memory">
-          <div class="game-top"><div><div class="game-label">GAME 02 / BRAIN MODE</div><h3>🧠 Memory Match</h3><p>Flip cards and find all 8 matching pairs.</p></div><div class="scoreboards"><div class="score"><small>MOVES</small><strong id="memory-moves">00</strong></div><div class="score"><small>MATCHED</small><strong id="memory-pairs">0/8</strong></div></div></div>
-          <div class="memory-container"><div id="memory-grid" class="memory-grid" aria-label="Memory game cards"></div><aside class="instructions"><span class="instructions-title">HOW TO PLAY_</span><p>Flip two cards. If the icons match, they stay visible.</p><p>Find all <strong>8 pairs</strong> in as few moves as possible.</p><div class="mini-badge">🧩 FLEX YOUR MEMORY</div><div id="memory-win" class="memory-win" role="status" aria-live="polite"></div></aside></div>
-          <div class="game-controls"><button class="primary-button" id="memory-restart">↻ NEW ROUND</button></div>
+
+        <section class="game-panel hidden" id="panel-memory" role="tabpanel" aria-labelledby="tab-memory" aria-hidden="true">
+          <div class="game-top">
+            <div>
+              <div class="game-label">GAME 02 / BRAIN MODE</div>
+              <h3>🧠 Dev Memory Match</h3>
+              <p>Match the technology cards. Find all 8 pairs in as few moves as possible.</p>
+            </div>
+            <div class="scoreboards" aria-label="Memory scores">
+              <div class="score"><small>MOVES</small><strong id="memory-moves">00</strong></div>
+              <div class="score"><small>MATCHED</small><strong id="memory-pairs">0/8</strong></div>
+            </div>
+          </div>
+
+          <div class="memory-container">
+            <div id="memory-grid" class="memory-grid" aria-label="Developer technology memory cards"></div>
+            <aside class="instructions">
+              <span class="instructions-title">HOW TO PLAY_</span>
+              <p>Flip two cards. If the technology labels match, they stay visible.</p>
+              <p>Match <strong>HTML, CSS, Python, SQL, JavaScript, Git, API, and DB</strong>.</p>
+              <div class="mini-badge">🧩 FLEX YOUR MEMORY</div>
+              <div id="memory-win" class="memory-win" role="status" aria-live="polite"></div>
+            </aside>
+          </div>
+
+          <div class="game-controls">
+            <button class="primary-button" id="memory-restart" type="button">↻ NEW ROUND</button>
+          </div>
         </section>
       </section>
     </main>
-    <footer>BY <a href="https://github.com/akimmstar" target="_blank" rel="noopener noreferrer">@AKIMMSTAR</a></span><span>HTML / CSS / JAVASCRIPT · 2026</span></footer>
+
+    <footer>
+      <span>BUILT BY <a href="https://github.com/akimmstar" target="_blank" rel="noopener noreferrer">@AKIMMSTAR</a></span>
+      <span>HTML / CSS / JAVASCRIPT · 2026</span>
+    </footer>
   </div>
 </body>
 </html>
