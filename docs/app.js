@@ -7,16 +7,34 @@ const panels = { snake: $('panel-snake'), memory: $('panel-memory') };
 let currentTab = 'snake';
 
 function showTab(which) {
+  if (!Object.prototype.hasOwnProperty.call(tabs, which)) return;
   currentTab = which;
   for (const key of Object.keys(tabs)) {
-    tabs[key].classList.toggle('active', key === which);
-    tabs[key].setAttribute('aria-selected', String(key === which));
-    panels[key].classList.toggle('hidden', key !== which);
+    const selected = key === which;
+    tabs[key].classList.toggle('active', selected);
+    tabs[key].setAttribute('aria-selected', String(selected));
+    tabs[key].tabIndex = selected ? 0 : -1;
+    panels[key].classList.toggle('hidden', !selected);
+    panels[key].setAttribute('aria-hidden', String(!selected));
+    panels[key].inert = !selected;
   }
   if (which !== 'snake' && snake.running && !snake.paused) pauseSnake();
 }
 tabs.snake.addEventListener('click', () => showTab('snake'));
 tabs.memory.addEventListener('click', () => showTab('memory'));
+
+for (const key of Object.keys(tabs)) {
+  tabs[key].addEventListener('keydown', (event) => {
+    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    const nextTab = event.key === 'Home' ? 'snake'
+      : event.key === 'End' ? 'memory'
+      : key === 'snake' ? 'memory' : 'snake';
+    showTab(nextTab);
+    tabs[nextTab].focus();
+  });
+}
+showTab('snake');
 
 // SNAKE — fixed-step movement, keyboard / touch controls.
 const canvas = $('snake-canvas');
