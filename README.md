@@ -179,10 +179,10 @@
 **02 · DEV MEMORY MATCH**
 
 <a href="https://akimmstar.github.io/akimmstar/?game=memory" title="Play Dev Memory Match">
-  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/dev-memory-card-v4.svg" width="100%" alt="Animated Dev Memory Match preview — technology cards continuously float and flip to reveal matching pairs" />
+  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/dev-memory-card-v5.svg" width="100%" alt="Animated Dev Memory Match preview — playing cards with classic ranks and suits float and flip automatically" />
 </a>
 
-<sub>Technology cards float and flip automatically to preview the matching game. Open the Arcade to play.</sub>
+<sub>Playing cards with classic ranks and suits float and flip automatically. Open the Arcade to match the pairs.</sub>
 
 <br/>
 
