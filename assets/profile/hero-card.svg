@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="286" viewBox="0 0 846 286" role="img" aria-labelledby="title desc">
+<title id="title">Luqmanul Hakim — Developer Profile</title>
+<desc id="desc">Animated neon profile introduction for Luqmanul Hakim, junior data engineer, with a floating pixel alien and glowing purple cyan lights.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#111827"/><stop offset=".58" stop-color="#0D1117"/><stop offset="1" stop-color="#17112B"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#A78BFA"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#F5F3FF"/><stop offset=".55" stop-color="#D8CCFF"/><stop offset="1" stop-color="#A5E8FF"/>
+  </linearGradient>
+  <radialGradient id="purpleGlow">
+    <stop offset="0" stop-color="#8B5CF6" stop-opacity=".29"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="blueGlow">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity=".2"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="7" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="1" y="1" width="844" height="284" rx="20" fill="url(#bg)" stroke="#39344E" stroke-width="1.5"/>
+<rect x="2" y="2" width="842" height="282" rx="19" fill="none" stroke="url(#edge)" stroke-width="1.2" stroke-dasharray="34 470 22 470" opacity=".9">
+  <animate attributeName="stroke-dashoffset" from="0" to="-996" dur="15s" repeatCount="indefinite"/>
+</rect>
+<circle cx="685" cy="128" r="145" fill="url(#purpleGlow)">
+  <animate attributeName="r" values="125;158;125" dur="5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".65;1;.65" dur="5s" repeatCount="indefinite"/>
+</circle>
+<circle cx="780" cy="232" r="112" fill="url(#blueGlow)">
+  <animate attributeName="r" values="94;124;94" dur="4.5s" repeatCount="indefinite"/>
+</circle>
+<path d="M28 22h48" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"/>
+<text x="29" y="49" fill="#C4B5FD" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="2.7">WELCOME TO MY DIGITAL SPACE</text>
+<text x="29" y="112" fill="url(#titleGrad)" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="800" letter-spacing="-1.35">LUQMANUL HAKIM</text>
+<text x="31" y="146" fill="#B7A6FA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="1">JUNIOR DATA ENGINEER</text>
+<text x="31" y="174" fill="#C9D1D9" font-family="Arial,Helvetica,sans-serif" font-size="13">Information Systems Student · Python · SQL · Web Development</text>
+<path d="M31 198H534" stroke="#303747" stroke-width="1"/>
+<circle cx="37" cy="222" r="3" fill="#A78BFA" filter="url(#softGlow)">
+  <animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+</circle>
+<text x="49" y="226" fill="#AAB4C2" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing=".4">LEARN</text>
+<path d="M98 222h24" stroke="#596579" stroke-width="1.2"/>
+<circle cx="132" cy="222" r="3" fill="#38BDF8" filter="url(#softGlow)"/>
+<text x="144" y="226" fill="#AAB4C2" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing=".4">BUILD</text>
+<path d="M190 222h24" stroke="#596579" stroke-width="1.2"/>
+<circle cx="224" cy="222" r="3" fill="#A78BFA" filter="url(#softGlow)"/>
+<text x="236" y="226" fill="#AAB4C2" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing=".4">IMPROVE</text>
+<text x="31" y="260" fill="#6F7D91" font-family="monospace" font-size="8.5" letter-spacing="1.35">PADANG, INDONESIA  /  ALWAYS LEARNING</text>
+
+<!-- Pixel alien mascot -->
+<ellipse cx="692" cy="238" rx="73" ry="10" fill="#8B5CF6" opacity=".17">
+  <animate attributeName="rx" values="68;54;68" dur="3.6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".17;.07;.17" dur="3.6s" repeatCount="indefinite"/>
+</ellipse>
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0 5;0 -8;0 5" dur="3.6s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" additive="sum" type="rotate" values="-3 692 145;3 692 145;-3 692 145" dur="7s" repeatCount="indefinite"/>
+  <circle cx="692" cy="138" r="73" fill="none" stroke="#A78BFA" stroke-opacity=".2" stroke-width="1.2" stroke-dasharray="3 9">
+    <animateTransform attributeName="transform" type="rotate" from="0 692 138" to="360 692 138" dur="28s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="692" cy="138" r="57" fill="none" stroke="#38BDF8" stroke-opacity=".17" stroke-width="1"/>
+  <!-- 8-bit alien silhouette -->
+  <g filter="url(#softGlow)">
+    <g fill="#8B5CF6">
+      <rect x="674" y="85" width="36" height="8"/><rect x="666" y="93" width="52" height="8"/>
+      <rect x="658" y="101" width="68" height="8"/><rect x="658" y="109" width="68" height="8"/>
+      <rect x="666" y="117" width="52" height="8"/><rect x="674" y="125" width="36" height="8"/>
+    </g>
+    <g fill="#38BDF8">
+      <rect x="666" y="133" width="12" height="8"/><rect x="706" y="133" width="12" height="8"/>
+      <rect x="674" y="141" width="12" height="8"/><rect x="698" y="141" width="12" height="8"/>
+      <rect x="682" y="149" width="28" height="8"/><rect x="674" y="157" width="12" height="8"/>
+      <rect x="698" y="157" width="12" height="8"/>
+    </g>
+    <g fill="#F5F3FF">
+      <rect x="674" y="109" width="12" height="12"/><rect x="698" y="109" width="12" height="12"/>
+    </g>
+    <g fill="#0D1117">
+      <rect x="678" y="113" width="5" height="5"/><rect x="702" y="113" width="5" height="5"/>
+    </g>
+  </g>
+</g>
+<!-- Pixel sparkles -->
+<g fill="#C4B5FD">
+  <rect x="603" y="85" width="5" height="5"><animate attributeName="opacity" values=".15;1;.15" dur="2.3s" repeatCount="indefinite"/></rect>
+  <rect x="763" y="87" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></rect>
+  <rect x="774" y="176" width="6" height="6"><animate attributeName="opacity" values=".1;.9;.1" dur="2.1s" repeatCount="indefinite"/></rect>
+  <rect x="614" y="190" width="4" height="4"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></rect>
+</g>
+<text x="790" y="260" text-anchor="end" fill="#747F95" font-family="monospace" font-size="8" letter-spacing="1.1">AKIMMSTAR / PROFILE</text>
+</svg>
