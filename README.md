@@ -164,24 +164,25 @@
 
 <div align="center">
 
-<p>Two mini games. One neon playground. Built for a quick break between coding sessions.</p>
+<p>Two mini games. One neon playground. Both previews animate automatically — no clicking needed.</p>
 
-<table align="center" width="100%" cellpadding="7" cellspacing="0">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://akimmstar.github.io/akimmstar/" title="Open Neon Snake in Developer Arcade">
-        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/neon-snake-card.svg" width="100%" alt="Neon Snake — classic arcade game" />
-      </a>
-      <sub>Classic reflex game · Keyboard and touch controls</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://akimmstar.github.io/akimmstar/?game=memory" title="Open Dev Memory Match in Developer Arcade">
-        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/dev-memory-card.svg" width="100%" alt="Dev Memory Match — match programming and technology cards" />
-      </a>
-      <sub>Tech-stack brain game · HTML, CSS, Python, SQL, JS, Git, API, DB</sub>
-    </td>
-  </tr>
-</table>
+**01 · NEON SNAKE**
+
+<a href="https://akimmstar.github.io/akimmstar/" title="Play Neon Snake">
+  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/neon-snake-card-v2.svg" width="100%" alt="Animated Neon Snake preview — the pixel snake continuously moves around a glowing grid" />
+</a>
+
+<sub>The pixel snake moves around the grid continuously. Open the Arcade to play with keyboard or touch controls.</sub>
+
+<br/>
+
+**02 · DEV MEMORY MATCH**
+
+<a href="https://akimmstar.github.io/akimmstar/?game=memory" title="Play Dev Memory Match">
+  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/dev-memory-card-v2.svg" width="100%" alt="Animated Dev Memory Match preview — technology cards continuously float and flip to reveal matching pairs" />
+</a>
+
+<sub>Technology cards float and flip automatically to preview the matching game. Open the Arcade to play.</sub>
 
 <br/>
 
@@ -191,7 +192,7 @@
 
 </div>
 
-<sub>Only two playable games are featured here. The Arcade opens in a responsive browser page—no installation required.</sub>
+<sub>Only two games are featured. The animated previews run automatically; the playable versions open in a responsive browser page with no installation required.</sub>
 
 ---
 
