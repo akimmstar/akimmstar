@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-labelledby="title desc">
+<title id="title">Neon Snake — Arcade Game 01</title>
+<desc id="desc">A neon pixel snake moving through a dark purple grid, representing the classic Snake arcade game.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#15102B"/></linearGradient>
+ <linearGradient id="border" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="418" height="218" rx="17" fill="url(#bg)" stroke="#4A4168" stroke-width="1.4"/>
+<rect x="18" y="18" width="188" height="184" rx="11" fill="#0B1020" stroke="#303A57"/>
+<g stroke="#25304A" stroke-width=".7" opacity=".8">
+ <path d="M31 29V191"/><path d="M51 29V191"/><path d="M71 29V191"/><path d="M91 29V191"/><path d="M111 29V191"/><path d="M131 29V191"/><path d="M151 29V191"/><path d="M171 29V191"/><path d="M191 29V191"/>
+ <path d="M29 39H195"/><path d="M29 58H195"/><path d="M29 77H195"/><path d="M29 96H195"/><path d="M29 115H195"/><path d="M29 134H195"/><path d="M29 153H195"/><path d="M29 172H195"/><path d="M29 191H195"/>
+</g>
+<g fill="#38BDF8" filter="url(#glow)">
+ <rect x="49" y="67" width="16" height="16" rx="4"/>
+ <rect x="67" y="67" width="16" height="16" rx="4"/>
+ <rect x="85" y="67" width="16" height="16" rx="4"/>
+ <rect x="103" y="67" width="16" height="16" rx="4"/>
+ <rect x="103" y="85" width="16" height="16" rx="4"/>
+ <rect x="103" y="103" width="16" height="16" rx="4"/>
+ <rect x="121" y="103" width="16" height="16" rx="4"/>
+ <rect x="139" y="103" width="16" height="16" rx="4"/>
+</g>
+<rect x="156" y="103" width="16" height="16" rx="4" fill="#A78BFA" filter="url(#glow)">
+ <animate attributeName="opacity" values="1;.4;1" dur="1.6s" repeatCount="indefinite"/>
+</rect>
+<circle cx="47" cy="157" r="6" fill="#FB7185" filter="url(#glow)"><animate attributeName="r" values="5;7;5" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="232" y="47" fill="#A78BFA" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2">GAME 01 / CLASSIC MODE</text>
+<text x="232" y="83" fill="#F3F0FF" font-family="Arial,sans-serif" font-size="27" font-weight="800">NEON SNAKE</text>
+<text x="232" y="109" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="12">Collect pixels. Grow longer.</text>
+<text x="232" y="127" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="12">Avoid the walls. Beat your best.</text>
+<path d="M232 148H393" stroke="#343B55"/>
+<rect x="232" y="163" width="108" height="28" rx="8" fill="#A78BFA" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".55"/>
+<text x="286" y="181" text-anchor="middle" fill="#D9CCFF" font-family="monospace" font-size="10" font-weight="700">PLAY IN BROWSER</text>
+<text x="392" y="205" text-anchor="end" fill="#71809A" font-family="monospace" font-size="8" letter-spacing="1">SNAKE / 01</text>
+</svg>
