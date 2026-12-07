@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="126" viewBox="0 0 620 126" role="img" aria-labelledby="title desc">
+<title id="title">Enter the Developer Arcade</title>
+<desc id="desc">Animated neon arcade call-to-action button for Neon Snake and Developer Memory games.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17122B"/><stop offset=".55" stop-color="#101827"/><stop offset="1" stop-color="#0D1926"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+ <linearGradient id="label" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9DFFF"/><stop offset="1" stop-color="#B8ECFF"/></linearGradient>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="2" y="2" width="616" height="122" rx="18" fill="url(#bg)" stroke="#3E3B5D" stroke-width="1.5"/>
+<rect x="3" y="3" width="614" height="120" rx="17" fill="none" stroke="url(#edge)" stroke-width="2" stroke-dasharray="110 250" stroke-linecap="round" filter="url(#glow)">
+ <animate attributeName="stroke-dashoffset" from="0" to="-720" dur="7s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/>
+</rect>
+<circle cx="64" cy="63" r="37" fill="#8B5CF6" opacity=".09"><animate attributeName="r" values="32;42;32" dur="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".06;.18;.06" dur="3.3s" repeatCount="indefinite"/></circle>
+<g transform="translate(35 34)" filter="url(#glow)">
+ <path d="M8 13h9l5-7h13l5 7h9a8 8 0 0 1 8 8v17a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V21a8 8 0 0 1 8-8z" fill="#251C48" stroke="#A78BFA" stroke-width="2"/>
+ <path d="M12 25v13M5.5 31.5h13" stroke="#D9CCFF" stroke-width="3.5" stroke-linecap="round"/>
+ <circle cx="39" cy="27" r="3.3" fill="#38BDF8"/><circle cx="47" cy="35" r="3.3" fill="#F0A7C0"/>
+ <path d="M22 6V1M27 6V1" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+</g>
+<text x="113" y="48" fill="#A78BFA" font-family="monospace" font-size="10" font-weight="800" letter-spacing="2.1">AKIMMSTAR / DEVELOPER PLAYGROUND</text>
+<text x="113" y="80" fill="url(#label)" font-family="Arial,sans-serif" font-size="27" font-weight="900" letter-spacing=".2">ENTER THE ARCADE</text>
+<text x="115" y="101" fill="#AEB9CD" font-family="Arial,sans-serif" font-size="11">NEON SNAKE  ·  DEV MEMORY MATCH</text>
+<g transform="translate(530 40)">
+ <rect width="61" height="45" rx="11" fill="#A78BFA" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".65"/>
+ <path d="M20 22h22M34 13l9 9-9 9" fill="none" stroke="#E9DFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="4" y="4" width="53" height="37" rx="8" fill="none" stroke="#38BDF8" stroke-opacity=".18">
+   <animate attributeName="stroke-opacity" values=".05;.65;.05" dur="2.2s" repeatCount="indefinite"/>
+ </rect>
+</g>
+<circle cx="595" cy="23" r="2.5" fill="#38BDF8"><animate attributeName="opacity" values=".1;1;.1" dur="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="16" cy="105" r="2.5" fill="#A78BFA"><animate attributeName="opacity" values="1;.1;1" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>
