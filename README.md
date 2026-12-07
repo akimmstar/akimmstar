@@ -160,44 +160,42 @@
 
 ---
 
-### 🎮 My Contribution Arcade
+### 🎮 Developer Arcade
 
-**👻 Pac-Man Contribution Animation**
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/pacman-contribution-graph.svg" />
-  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution animation" />
-</picture>
+<p>Two mini games. One neon playground. Built for a quick break between coding sessions.</p>
 
-**🧱 Breakout Contribution Animation**
+<table align="center" width="100%" cellpadding="7" cellspacing="0">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://akimmstar.github.io/akimmstar/" title="Open Neon Snake in Developer Arcade">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/neon-snake-card.svg" width="100%" alt="Neon Snake — classic arcade game" />
+      </a>
+      <sub>Classic reflex game · Keyboard and touch controls</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://akimmstar.github.io/akimmstar/" title="Open Dev Memory Match in Developer Arcade">
+        <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/dev-memory-card.svg" width="100%" alt="Dev Memory Match — match programming and technology cards" />
+      </a>
+      <sub>Tech-stack brain game · HTML, CSS, Python, SQL, JS, Git, API, DB</sub>
+    </td>
+  </tr>
+</table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/breakout-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/breakout-contribution-graph.svg" />
-  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/breakout-contribution-graph.svg" width="100%" alt="Breakout contribution animation" />
-</picture>
+<br/>
 
-<details>
-<summary>🐍 Bonus: Snake Contribution Animation</summary>
+<a href="https://akimmstar.github.io/akimmstar/" title="Enter the Developer Arcade">
+  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/arcade/enter-arcade-button.svg" width="100%" alt="Enter the Arcade — play Neon Snake and Dev Memory Match" />
+</a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akimmstar/akimmstar/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/output/github-contribution-grid-snake.svg" width="100%" alt="Snake contribution animation" />
-</picture>
+</div>
 
-</details>
+<sub>Only two playable games are featured here. The Arcade opens in a responsive browser page—no installation required.</sub>
 
 ---
 
 <div align="center">
-
-### 🕹️ Want to Play Instead of Just Watching?
-
-[![Play Arcade](https://img.shields.io/badge/PLAY_SNAKE_%26_MEMORY-7C3AED?style=for-the-badge&logo=gamejolt&logoColor=white)](https://akimmstar.github.io/akimmstar/)
-
-*Explore my interactive Developer Arcade!*
 
 ✨ **Always Learning. Always Building.** ✨
 
