@@ -34,7 +34,8 @@ for (const key of Object.keys(tabs)) {
     tabs[nextTab].focus();
   });
 }
-showTab('snake');
+const requestedGame = new URLSearchParams(window.location.search).get('game');
+showTab(requestedGame === 'memory' ? 'memory' : 'snake');
 
 // SNAKE — fixed-step movement, keyboard / touch controls.
 const canvas = $('snake-canvas');
