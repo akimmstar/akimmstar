@@ -102,7 +102,7 @@
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/akimmstar/Tamantulipp" title="View Taman Tulip project repository">
+      <a href="https://akimmstar.github.io/Tamantulipp/" title="View Taman Tulip project repository">
         <img src="https://raw.githubusercontent.com/akimmstar/akimmstar/main/assets/projects/tamantulipp.svg" width="100%" alt="Taman Tulip — interactive flower garden"/>
       </a>
     </td>
